@@ -1,0 +1,26 @@
+
+> presentation@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 7.4s (2589 modules)
+ GET / 200 in 7599ms
+ ✓ Compiled in 284ms (1278 modules)
+ GET / 200 in 40ms
+ ✓ Compiled /favicon.ico in 316ms (1316 modules)
+ GET /favicon.ico 200 in 376ms
+ ✓ Compiled in 498ms (2562 modules)
+ ✓ Compiled in 182ms (1278 modules)
+ ✓ Compiled in 307ms (2562 modules)
+ ✓ Compiled in 1646ms (3368 modules)
+ GET / 200 in 114ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1043ms (3357 modules)
+ GET /_next/static/css/app/layout.css?v=1777330820839 404 in 1158ms
+ GET /_next/static/chunks/main-app.js?v=1777330820839 404 in 1157ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 1157ms
